@@ -1,10 +1,11 @@
-# ğŸ¦ BankSync â€“ Distributed Banking Management System
+# ?? BankSync - Distributed Banking Management System
+# ?? BankSync - Distributed Banking Management System
 
 **BankSync** is a web-based Distributed Banking Management System developed to manage banking operations across multiple branches. It provides a centralized platform for managing customers, bank accounts, transactions, inter-branch transfers, and financial reports.
 
 The system is designed to demonstrate how banking operations can be managed efficiently across different branches.
 
-## ğŸš€ Key Features
+## ?? Key Features
 
 - **User Authentication:** Secure login and session-based access.
 - **Customer Management:** Add, view, and manage customer records.
@@ -15,7 +16,7 @@ The system is designed to demonstrate how banking operations can be managed effi
 - **Financial Reports:** View banking statistics and financial summaries.
 - **Dashboard:** Access important banking information from one place.
 
-## ğŸ› ï¸ Technologies Used
+## ??? Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -27,17 +28,17 @@ The system is designed to demonstrate how banking operations can be managed effi
 | XAMPP | Local development server |
 | MySQL Workbench | Database management |
 
-## ğŸ¢ System Structure
+## ?? System Structure
 
 The system demonstrates banking operations across multiple branches:
 
-- Head Office â€“ Islamabad
-- Branch 1 â€“ Lahore
-- Branch 2 â€“ Karachi
+- Head Office - Islamabad
+- Branch 1 - Lahore
+- Branch 2 - Karachi
 
 Each branch can manage its banking operations, while the system supports inter-branch fund transfers and centralized reporting.
 
-## âš™ï¸ Installation & Setup
+## ?? Installation & Setup
 
 Follow these steps to run BankSync locally.
 
@@ -86,38 +87,38 @@ Open your browser and visit:
 http://localhost/BankSync
 ```
 
-## ğŸ“ Project Structure
+## ?? Project Structure
 
 ```text
 BankSync/
-â”‚
-â”œâ”€â”€ assets/
-â”‚   â”œâ”€â”€ script.js
-â”‚   â””â”€â”€ style.css
-â”‚
-â”œâ”€â”€ config/
-â”‚   â””â”€â”€ db.example.php
-â”‚
-â”œâ”€â”€ includes/
-â”‚   â””â”€â”€ auth.php
-â”‚
-â”œâ”€â”€ modules/
-â”‚   â”œâ”€â”€ accounts.php
-â”‚   â”œâ”€â”€ branches.php
-â”‚   â”œâ”€â”€ customers.php
-â”‚   â”œâ”€â”€ edit_account.php
-â”‚   â”œâ”€â”€ edit_customer.php
-â”‚   â”œâ”€â”€ reports.php
-â”‚   â”œâ”€â”€ transactions.php
-â”‚   â””â”€â”€ transfers.php
-â”‚
-â”œâ”€â”€ dashboard.php
-â”œâ”€â”€ index.php
-â”œâ”€â”€ login.php
-â””â”€â”€ logout.php
+³
+ÃÄÄ assets/
+³   ÃÄÄ script.js
+³   ÀÄÄ style.css
+³
+ÃÄÄ config/
+³   ÀÄÄ db.example.php
+³
+ÃÄÄ includes/
+³   ÀÄÄ auth.php
+³
+ÃÄÄ modules/
+³   ÃÄÄ accounts.php
+³   ÃÄÄ branches.php
+³   ÃÄÄ customers.php
+³   ÃÄÄ edit_account.php
+³   ÃÄÄ edit_customer.php
+³   ÃÄÄ reports.php
+³   ÃÄÄ transactions.php
+³   ÀÄÄ transfers.php
+³
+ÃÄÄ dashboard.php
+ÃÄÄ index.php
+ÃÄÄ login.php
+ÀÄÄ logout.php
 ```
 
-## ğŸ¯ Project Objectives
+## ?? Project Objectives
 
 - Understand distributed banking operations.
 - Manage banking data through a web-based system.
@@ -126,7 +127,7 @@ BankSync/
 - Generate useful financial reports.
 - Apply practical PHP and MySQL development concepts.
 
-## ğŸ‘¨â€ğŸ’» Developer
+## ????? Developer
 
 **Muneeb Ur Rahman**
 
@@ -135,10 +136,10 @@ University of Kotli AJ&K
 
 **GitHub:** [Muneebchohan30](https://github.com/Muneebchohan30)
 
-## ğŸ“Œ Project Status
+## ?? Project Status
 
 Developed as an academic semester project to demonstrate practical web development and distributed banking management concepts.
 
 ---
 
-â­ If you find this project useful, feel free to explore the repository.
+? If you find this project useful, feel free to explore the repository.
