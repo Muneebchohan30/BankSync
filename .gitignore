@@ -1,0 +1,19 @@
+# Database credentials
+/config/db.php
+
+# Backup files
+*_backup.php
+
+# Temporary testing
+test_db.php
+
+# Environment files
+.env
+.env.*
+
+# Old development files
+*_before_*.php
+*_before_status.php
+
+# Admin setup script
+/modules/setup_admin.php
